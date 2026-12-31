@@ -82,4 +82,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/adiranjan132/adiranjan13Leetcodechallenge/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/adiranjan132/adiranjan13Leetcodechallenge/tree/master/0013-roman-to-integer) |
+| [1021-remove-outermost-parentheses](https://github.com/adiranjan132/adiranjan13Leetcodechallenge/tree/master/1021-remove-outermost-parentheses) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/adiranjan132/adiranjan13Leetcodechallenge/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/adiranjan132/adiranjan13Leetcodechallenge/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
